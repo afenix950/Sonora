@@ -1,0 +1,6 @@
+{
+    "platform":  "tizen",
+    "version":  "2.3.2",
+    "notes":  "Ожидающий включения ТВ звонок отменяется кнопкой «стоп» с ПК, выключением или удалением будильника. / A waiting alarm is cancelled by stop, switching off or removing it.",
+    "file":  "Sonora-app.json"
+}
